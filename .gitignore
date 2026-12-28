@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local run output and bot state (state lives outside the repo by default)
+output/
+state.json
+*.tmp
+
+# Secrets and credentials: never commit these
+.env
+.env.*
+*.key
+credentials*.json
+.predicted/
